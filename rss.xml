@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>151shi23 的小站</title><description>Minecraft 工具 · Android · 全栈开发</description><link>https://123a.qd.je/</link><language>zh_CN</language><item><title>你好，世界</title><link>https://123a.qd.je/posts/welcome/</link><guid isPermaLink="true">https://123a.qd.je/posts/welcome/</guid><description>博客正式开张。先介绍一下我是谁、在做什么，以及这个小站以后会写些什么。</description><pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;欢迎来到我的小站。我是 &lt;strong&gt;151shi23&lt;/strong&gt;，一名 Minecraft 工具与 AI 开发者，平时独立做一些 Android、全栈和 MCP 方向的项目。&lt;/p&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;这里会写什么&quot;&gt;这里会写什么&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/welcome/#%E8%BF%99%E9%87%8C%E4%BC%9A%E5%86%99%E4%BB%80%E4%B9%88&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;项目笔记&lt;/strong&gt;：AshenFlame Foundry、Qlillil、烬火社区这些项目是怎么做的、踩过哪些坑&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;技术折腾&lt;/strong&gt;：Android / Kotlin / Next.js / Python / MCP 相关&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;日常随笔&lt;/strong&gt;：想到什么写什么&lt;/li&gt;
+&lt;/ul&gt;&lt;/section&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;最近在做的项目&quot;&gt;最近在做的项目&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/welcome/#%E6%9C%80%E8%BF%91%E5%9C%A8%E5%81%9A%E7%9A%84%E9%A1%B9%E7%9B%AE&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;div class=&quot;table-wrapper&quot;&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;项目&lt;/th&gt;&lt;th&gt;一句话介绍&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;AshenFlame Foundry&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;我的世界安卓工具箱：存档导出 OBJ、3D 预览、贴图导出，全程离线&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Qlillil&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;克制、轻快的第三方哔哩哔哩安卓客户端&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;烬火社区&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;全栈社区引擎：论坛 / 频道 / 实时群聊 / 插件生态&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;NetEase Minecraft Super MCP&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;网易 ModSDK 官方 MCP + 运行时桥接聚合层&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;p&gt;更多内容可以去 &lt;a href=&quot;https://123a.qd.je/projects/&quot; data-content-link-kind=&quot;internal&quot;&gt;项目页&lt;/a&gt; 或我的 &lt;a href=&quot;https://github.com/151shi23&quot; data-content-link-kind=&quot;external&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;GitHub&lt;/a&gt; 看看。&lt;/p&gt;&lt;p&gt;这个站用 &lt;a href=&quot;https://github.com/matsuzaka-yuki/Mizuki&quot; data-content-link-kind=&quot;external&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;Mizuki&lt;/a&gt; 主题搭建，基于 Astro，纯静态部署在 Cloudflare Pages 上。后面会慢慢把内容填满。&lt;/p&gt;&lt;/section&gt;</content:encoded></item><item><title>AshenFlame Foundry：把 Minecraft 存档导出成 3D 模型的安卓工具箱</title><link>https://123a.qd.je/posts/ashenflame-foundry/</link><guid isPermaLink="true">https://123a.qd.je/posts/ashenflame-foundry/</guid><description>我的世界网易版 / Java / 基岩版安卓工具箱，47 个本地工具 + 132 个网页入口，存档转 OBJ、3D 预览、贴图导出，全程离线。</description><pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;strong&gt;AshenFlame Foundry（烬火工具箱）&lt;/strong&gt; 是我做的一个 Minecraft 安卓工具箱：在手机上就能把存档里的建筑导出成 OBJ + MTL + 贴图，直接拖进 Blender / Prisma3D / C4D。&lt;/p&gt;
+&lt;a id=&quot;GC6kemvu-card&quot; class=&quot;card-github fetch-waiting no-styling&quot; href=&quot;https://github.com/151shi23/AshenFlameFoundry&quot; target=&quot;_blank&quot;&gt;&lt;div class=&quot;gc-titlebar&quot;&gt;&lt;div class=&quot;gc-titlebar-left&quot;&gt;&lt;div class=&quot;gc-owner&quot;&gt;&lt;div id=&quot;GC6kemvu-avatar&quot; class=&quot;gc-avatar&quot;&gt;&lt;/div&gt;&lt;div class=&quot;gc-user&quot;&gt;151shi23&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;gc-divider&quot;&gt;/&lt;/div&gt;&lt;div class=&quot;gc-repo&quot;&gt;AshenFlameFoundry&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;github-logo&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div id=&quot;GC6kemvu-description&quot; class=&quot;gc-description&quot;&gt;Waiting for api.github.com...&lt;/div&gt;&lt;div class=&quot;gc-infobar&quot;&gt;&lt;div id=&quot;GC6kemvu-stars&quot; class=&quot;gc-stars&quot;&gt;00K&lt;/div&gt;&lt;div id=&quot;GC6kemvu-forks&quot; class=&quot;gc-forks&quot;&gt;0K&lt;/div&gt;&lt;div id=&quot;GC6kemvu-license&quot; class=&quot;gc-license&quot;&gt;0K&lt;/div&gt;&lt;span id=&quot;GC6kemvu-language&quot; class=&quot;gc-language&quot;&gt;Waiting...&lt;/span&gt;&lt;/div&gt;&lt;/a&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;它能做什么&quot;&gt;它能做什么&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/ashenflame-foundry/#%E5%AE%83%E8%83%BD%E5%81%9A%E4%BB%80%E4%B9%88&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;框选即导出&lt;/strong&gt;：在存档里拉一个长方体，只导这一块；坐标、维度、缩放都可调&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;带贴图&lt;/strong&gt;：输出 OBJ + MTL + PNG，模型和材质一起打包&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;三种存档&lt;/strong&gt;：Java 版、基岩版、网易版，自动识别格式并解密&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;模组地图&lt;/strong&gt;：装了模组的存档也能转，认不出的方块按占位处理，不中断导出&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;内置预览&lt;/strong&gt;：导出前先在手机上转一圈，确认没问题再打包&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;全程离线&lt;/strong&gt;：转换在设备本地完成，存档不出手机&lt;/li&gt;
+&lt;/ul&gt;&lt;blockquote&gt;
+&lt;p&gt;转换只读存档，不改原文件。导出结果落在「下载」目录，是一个可直接解压的 ZIP。&lt;/p&gt;
+&lt;/blockquote&gt;&lt;/section&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;工具箱里有什么&quot;&gt;工具箱里有什么&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/ashenflame-foundry/#%E5%B7%A5%E5%85%B7%E7%AE%B1%E9%87%8C%E6%9C%89%E4%BB%80%E4%B9%88&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;按代码登记表逐行统计：&lt;strong&gt;47 个本地工具 + 132 条网页入口，合计 179 项&lt;/strong&gt;。&lt;/p&gt;&lt;div class=&quot;table-wrapper&quot;&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;类目&lt;/th&gt;&lt;th&gt;数量&lt;/th&gt;&lt;th&gt;代表工具&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;存档 · 导出 · 转换&lt;/td&gt;&lt;td&gt;6&lt;/td&gt;&lt;td&gt;存档导出、网易存档解密、基岩 → Java、真实世界生成&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;建模 · 预览 · 模型工具&lt;/td&gt;&lt;td&gt;11&lt;/td&gt;&lt;td&gt;3D 预览、AR 实景摆放、蓝图中心、图片转模型、皮肤工作室&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;材质 · 资源&lt;/td&gt;&lt;td&gt;4&lt;/td&gt;&lt;td&gt;基岩材质包转 Java、Java 材质包转基岩、资源广场&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;玩机 · 系统 · 安全&lt;/td&gt;&lt;td&gt;9&lt;/td&gt;&lt;td&gt;基岩版启动器、搞机工具箱、文件保险箱、安全守护&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;音频 · 视频 · 图像&lt;/td&gt;&lt;td&gt;8&lt;/td&gt;&lt;td&gt;本地播放器、音乐播放器、视频剪辑、GIF 工具&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;创作 · AI · 其他&lt;/td&gt;&lt;td&gt;9&lt;/td&gt;&lt;td&gt;AI 动画助手、动作捕捉、Blender 渲染、串词工具箱&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;快速上手&quot;&gt;快速上手&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/ashenflame-foundry/#%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ol&gt;
+&lt;li&gt;从 &lt;a href=&quot;https://github.com/151shi23/AshenFlameFoundry/releases&quot; data-content-link-kind=&quot;external&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;Releases&lt;/a&gt; 装最新版&lt;/li&gt;
+&lt;li&gt;选存档文件夹（支持 Shizuku 直读 &lt;code&gt;Android/data&lt;/code&gt;）&lt;/li&gt;
+&lt;li&gt;填 &lt;code&gt;X Y Z&lt;/code&gt; 框选，选对&lt;strong&gt;维度&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;点「开始导出」→ 得到 OBJ + MTL + 贴图，可打包 ZIP 到「下载」&lt;/li&gt;
+&lt;/ol&gt;&lt;/section&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;相关链接&quot;&gt;相关链接&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/ashenflame-foundry/#%E7%9B%B8%E5%85%B3%E9%93%BE%E6%8E%A5&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;主仓库：&lt;a href=&quot;https://github.com/151shi23/AshenFlameFoundry&quot; data-content-link-kind=&quot;external&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;AshenFlameFoundry&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;官方文档：&lt;a href=&quot;https://151shi23.github.io/AshenFlameFoundry-Docs/&quot; data-content-link-kind=&quot;external&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;151shi23.github.io/AshenFlameFoundry-Docs&lt;/a&gt;（150 页，每个功能一页）&lt;/li&gt;
+&lt;li&gt;官网：&lt;a href=&quot;https://151shi23.github.io/ACE-.github.io/&quot; data-content-link-kind=&quot;external&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;ACE-.github.io&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;资源广场：&lt;a href=&quot;https://github.com/151shi23/MinewaysMobile-Resources&quot; data-content-link-kind=&quot;external&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;MinewaysMobile-Resources&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;项目还在持续更新，欢迎提 Issue / PR。&lt;/p&gt;&lt;/section&gt;</content:encoded></item><item><title>Qlillil：一个克制、轻快的第三方哔哩哔哩安卓客户端</title><link>https://123a.qd.je/posts/qlillil/</link><guid isPermaLink="true">https://123a.qd.je/posts/qlillil/</guid><description>Kotlin + Jetpack Compose 写的第三方 B 站客户端，只有推荐、动态、搜索、播放、互动和设置，没有大会员、购物、直播。</description><pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;strong&gt;Qlillil&lt;/strong&gt; 是我写的一个第三方哔哩哔哩安卓客户端。做它的原因很简单：只想看视频，自己挑着看。&lt;/p&gt;
+&lt;a id=&quot;GCpo5jva-card&quot; class=&quot;card-github fetch-waiting no-styling&quot; href=&quot;https://github.com/151shi23/Qlillil&quot; target=&quot;_blank&quot;&gt;&lt;div class=&quot;gc-titlebar&quot;&gt;&lt;div class=&quot;gc-titlebar-left&quot;&gt;&lt;div class=&quot;gc-owner&quot;&gt;&lt;div id=&quot;GCpo5jva-avatar&quot; class=&quot;gc-avatar&quot;&gt;&lt;/div&gt;&lt;div class=&quot;gc-user&quot;&gt;151shi23&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;gc-divider&quot;&gt;/&lt;/div&gt;&lt;div class=&quot;gc-repo&quot;&gt;Qlillil&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;github-logo&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div id=&quot;GCpo5jva-description&quot; class=&quot;gc-description&quot;&gt;Waiting for api.github.com...&lt;/div&gt;&lt;div class=&quot;gc-infobar&quot;&gt;&lt;div id=&quot;GCpo5jva-stars&quot; class=&quot;gc-stars&quot;&gt;00K&lt;/div&gt;&lt;div id=&quot;GCpo5jva-forks&quot; class=&quot;gc-forks&quot;&gt;0K&lt;/div&gt;&lt;div id=&quot;GCpo5jva-license&quot; class=&quot;gc-license&quot;&gt;0K&lt;/div&gt;&lt;span id=&quot;GCpo5jva-language&quot; class=&quot;gc-language&quot;&gt;Waiting...&lt;/span&gt;&lt;/div&gt;&lt;/a&gt;
+&lt;blockquote&gt;
+&lt;p&gt;没有大会员入口，没有购物，没有频道，没有直播。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;为什么是-qlillil&quot;&gt;为什么是 Qlillil&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/qlillil/#%E4%B8%BA%E4%BB%80%E4%B9%88%E6%98%AF-qlillil&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;干净&lt;/strong&gt;：只有推荐、动态、搜索、播放、互动、设置，没有多余入口&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;好看&lt;/strong&gt;：粉紫渐变创作者名片、沉浸式播放页、双列封面网格&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;省流&lt;/strong&gt;：本地缓存 + 离线视频缓存，看过的不再重复下载；支持只连 Wi-Fi 时缓存&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;顺手&lt;/strong&gt;：长按点赞一键三连、评论楼中楼、UP 主页直接关注&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;原生&lt;/strong&gt;：Kotlin + Jetpack Compose，无跨平台壳，启动快、动画顺&lt;/li&gt;
+&lt;/ul&gt;&lt;/section&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;功能一览&quot;&gt;功能一览&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/qlillil/#%E5%8A%9F%E8%83%BD%E4%B8%80%E8%A7%88&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;div class=&quot;table-wrapper&quot;&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;模块&lt;/th&gt;&lt;th&gt;能力&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;推荐&lt;/td&gt;&lt;td&gt;双列网格、下拉 / 顶栏刷新、自动翻页、已缓存角标&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;动态&lt;/td&gt;&lt;td&gt;竖刷关注动态、游标分页、点赞、一键三连、未登录引导&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;搜索&lt;/td&gt;&lt;td&gt;视频 / 创作者两分类，热门关键词与本地搜索历史&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;创作者主页&lt;/td&gt;&lt;td&gt;名片、关注 / 取关 / 互关、投稿网格、最新 / 最热切换&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;播放&lt;/td&gt;&lt;td&gt;Media3 MP4、全屏横屏、自绘弹幕、清晰度、分 P&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;互动&lt;/td&gt;&lt;td&gt;点赞、投币、收藏、一键三连、评论、楼中楼、回复、分享&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;离线缓存&lt;/td&gt;&lt;td&gt;单视频缓存、进度显示、自动预缓存、仅 Wi-Fi、2GB 上限&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;账号&lt;/td&gt;&lt;td&gt;官方扫码登录 / 退出，不收集账号密码&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;技术栈&quot;&gt;技术栈&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/qlillil/#%E6%8A%80%E6%9C%AF%E6%A0%88&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;div class=&quot;table-wrapper&quot;&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;层&lt;/th&gt;&lt;th&gt;选型&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;语言&lt;/td&gt;&lt;td&gt;Kotlin&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;UI&lt;/td&gt;&lt;td&gt;Jetpack Compose + Material 3&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;播放&lt;/td&gt;&lt;td&gt;Media3 ExoPlayer&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;网络&lt;/td&gt;&lt;td&gt;OkHttp + Kotlin Coroutines&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;二维码&lt;/td&gt;&lt;td&gt;ZXing&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;构建&lt;/td&gt;&lt;td&gt;Gradle 8.14.5 / AGP 8.13.2&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;p&gt;依赖刻意保持精简，没有引入 Retrofit、序列化框架、图片加载库、Room、Navigation 或依赖注入框架。&lt;/p&gt;&lt;/section&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;已知限制&quot;&gt;已知限制&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/qlillil/#%E5%B7%B2%E7%9F%A5%E9%99%90%E5%88%B6&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;仅支持 MP4 渐进流，不做 1080P+ / 4K / DASH&lt;/li&gt;
+&lt;li&gt;弹幕最多拉取前 3 段（约 18 分钟），不支持发送弹幕&lt;/li&gt;
+&lt;li&gt;评论支持楼中楼展示与回复，不支持删除、举报&lt;/li&gt;
+&lt;li&gt;无深浅色主题切换；播放页固定深色，其余固定浅色&lt;/li&gt;
+&lt;/ul&gt;&lt;/section&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;安装&quot;&gt;安装&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/qlillil/#%E5%AE%89%E8%A3%85&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;去 &lt;a href=&quot;https://github.com/151shi23/Qlillil/releases&quot; data-content-link-kind=&quot;external&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;Releases&lt;/a&gt; 下载 &lt;code&gt;app-debug.apk&lt;/code&gt;，要求 Android 8.0（API 24）及以上。&lt;/p&gt;&lt;div class=&quot;expressive-code&quot;&gt;&lt;figure class=&quot;frame&quot; data-language=&quot;bash&quot;&gt;&lt;figcaption class=&quot;header&quot;&gt;&lt;/figcaption&gt;&lt;pre data-language=&quot;bash&quot; class=&quot;wrap&quot; style=&quot;--ecMaxLine:28ch&quot;&gt;&lt;code&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;1&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span style=&quot;--0:#6F42C1;--1:#B392F0&quot;&gt;adb&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;install&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#005CC5;--1:#79B8FF&quot;&gt;-r&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;app-debug.apk&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/code&gt;&lt;/pre&gt;&lt;div class=&quot;copy-btn-icon&quot;&gt;&lt;/div&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;源码：&lt;a href=&quot;https://github.com/151shi23/Qlillil&quot; data-content-link-kind=&quot;external&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;github.com/151shi23/Qlillil&lt;/a&gt;&lt;/p&gt;&lt;/section&gt;</content:encoded></item><item><title>烬火社区 JinHuo Community：从论坛到全栈社区引擎</title><link>https://123a.qd.je/posts/jinhuo-community/</link><guid isPermaLink="true">https://123a.qd.je/posts/jinhuo-community/</guid><description>一个面向游戏玩家与创作者的全栈社区平台：论坛、频道、实时群聊、游戏工坊、插件生态、赛事引擎与 AEGIS 智能安全防护。</description><pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;strong&gt;烬火社区（JinHuo Community）&lt;/strong&gt; 是我在做的一个全栈社区平台。它不只是一个论坛：在帖子、频道、实时群聊之上，还叠加了游戏工坊与成绩反作弊、插件运行时、赛事引擎、AI 助手、主题商店、虚拟经济与多层次安全体系。&lt;/p&gt;
+&lt;a id=&quot;GCf5gp9n-card&quot; class=&quot;card-github fetch-waiting no-styling&quot; href=&quot;https://github.com/151shi23/jinhuo-community&quot; target=&quot;_blank&quot;&gt;&lt;div class=&quot;gc-titlebar&quot;&gt;&lt;div class=&quot;gc-titlebar-left&quot;&gt;&lt;div class=&quot;gc-owner&quot;&gt;&lt;div id=&quot;GCf5gp9n-avatar&quot; class=&quot;gc-avatar&quot;&gt;&lt;/div&gt;&lt;div class=&quot;gc-user&quot;&gt;151shi23&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;gc-divider&quot;&gt;/&lt;/div&gt;&lt;div class=&quot;gc-repo&quot;&gt;jinhuo-community&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;github-logo&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div id=&quot;GCf5gp9n-description&quot; class=&quot;gc-description&quot;&gt;Waiting for api.github.com...&lt;/div&gt;&lt;div class=&quot;gc-infobar&quot;&gt;&lt;div id=&quot;GCf5gp9n-stars&quot; class=&quot;gc-stars&quot;&gt;00K&lt;/div&gt;&lt;div id=&quot;GCf5gp9n-forks&quot; class=&quot;gc-forks&quot;&gt;0K&lt;/div&gt;&lt;div id=&quot;GCf5gp9n-license&quot; class=&quot;gc-license&quot;&gt;0K&lt;/div&gt;&lt;span id=&quot;GCf5gp9n-language&quot; class=&quot;gc-language&quot;&gt;Waiting...&lt;/span&gt;&lt;/div&gt;&lt;/a&gt;
+&lt;blockquote&gt;
+&lt;p&gt;不诱于誉，不恐于诽，率道而行，端然正己。
+——《荀子·非十二子》&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;规模数据&quot;&gt;规模数据&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/jinhuo-community/#%E8%A7%84%E6%A8%A1%E6%95%B0%E6%8D%AE&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;div class=&quot;table-wrapper&quot;&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;指标&lt;/th&gt;&lt;th&gt;数量&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;页面路由&lt;/td&gt;&lt;td&gt;151&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;API 端点&lt;/td&gt;&lt;td&gt;423&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;数据表&lt;/td&gt;&lt;td&gt;294&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;UI 组件文件&lt;/td&gt;&lt;td&gt;122&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;核心工具模块&lt;/td&gt;&lt;td&gt;80+&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;可处罚功能（AEGIS）&lt;/td&gt;&lt;td&gt;25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;插件钩子&lt;/td&gt;&lt;td&gt;30+&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;主题可调参数&lt;/td&gt;&lt;td&gt;100+&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;赛事赛制&lt;/td&gt;&lt;td&gt;4&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;管理后台页面&lt;/td&gt;&lt;td&gt;30&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;技术架构&quot;&gt;技术架构&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/jinhuo-community/#%E6%8A%80%E6%9C%AF%E6%9E%B6%E6%9E%84&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;基于 &lt;strong&gt;Next.js 16 App Router&lt;/strong&gt;，前后端同仓、同端口部署&lt;/li&gt;
+&lt;li&gt;页面与 API 跑在 Next.js（默认 &lt;code&gt;5000&lt;/code&gt; 端口）&lt;/li&gt;
+&lt;li&gt;实时能力（群聊、在线状态、Minecraft TCP 桥接）由 &lt;code&gt;server.js&lt;/code&gt; 的 Express + &lt;code&gt;ws&lt;/code&gt; 提供，与 HTTP 同端口&lt;/li&gt;
+&lt;li&gt;数据库为 &lt;strong&gt;PostgreSQL&lt;/strong&gt;，统一通过 Drizzle ORM 访问&lt;/li&gt;
+&lt;li&gt;桌面端（侧边栏 + 主内容 + 右侧面板）与移动端（底部导航 + 单列）两套布局自动切换，断点 &lt;code&gt;1024px&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/section&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;功能模块&quot;&gt;功能模块&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/jinhuo-community/#%E5%8A%9F%E8%83%BD%E6%A8%A1%E5%9D%97&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;社区与内容&lt;/strong&gt;：分区 / 分类 / 话题、Markdown 发帖、评论盖楼、精选置顶、举报与评审团仲裁、帖子装扮&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;频道&lt;/strong&gt;：频道组 → 频道 → 子频道三级结构，成员、角色、邀请、公告；付费频道 Pro 支持订阅与商品订单&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;实时群聊与私信&lt;/strong&gt;：WebSocket 实时收发、在线用户、已读状态、私信与通知&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;内容频道&lt;/strong&gt;：小说（卷章 / 打赏 / 审核）、新闻、更多内容模块&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;游戏工坊&lt;/strong&gt;：成绩反作弊、赛事引擎（单败 / 双败 / 瑞士 / 小组循环）&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;插件生态&lt;/strong&gt;：30+ 插件钩子，主题商店 3.0&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AEGIS&lt;/strong&gt;：覆盖发帖、评论、AI、支付、游戏等 25 项功能的智能安全防护&lt;/li&gt;
+&lt;/ul&gt;&lt;/section&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;仓库&quot;&gt;仓库&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/jinhuo-community/#%E4%BB%93%E5%BA%93&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;公开镜像版本，密钥、生产域名与管理员账号均已替换为占位符，部署前请阅读仓库里的安全与配置说明。&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;GitHub：&lt;a href=&quot;https://github.com/151shi23/jinhuo-community&quot; data-content-link-kind=&quot;external&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;151shi23/jinhuo-community&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/section&gt;</content:encoded></item><item><title>NetEase Minecraft Super MCP：把官方 MCP 和运行时桥接起来</title><link>https://123a.qd.je/posts/netease-mc-super-mcp/</link><guid isPermaLink="true">https://123a.qd.je/posts/netease-mc-super-mcp/</guid><description>把网易《我的世界》ModSDK 官方 MCP 与社区运行时工具聚合成单一 stdio 入口，并补上体检、台账、离线检索六个元工具。</description><pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;strong&gt;NetEase Minecraft Super MCP&lt;/strong&gt; 是一个 stdio MCP 服务，把&lt;strong&gt;网易《我的世界》中国版 ModSDK 官方 MCP&lt;/strong&gt; 与&lt;strong&gt;社区运行时工具&lt;/strong&gt;聚合成单一入口。&lt;/p&gt;
+&lt;p&gt;官方 MCP 能保证「写对」，但不碰运行时；社区工具能「跑通」，但模型往往不知道何时该用。这个项目把两者放进同一个工具命名空间，并补上体检、台账、离线兜底六个元工具。&lt;/p&gt;
+&lt;a id=&quot;GCx720k2-card&quot; class=&quot;card-github fetch-waiting no-styling&quot; href=&quot;https://github.com/151shi23/netease-mc-super-mcp&quot; target=&quot;_blank&quot;&gt;&lt;div class=&quot;gc-titlebar&quot;&gt;&lt;div class=&quot;gc-titlebar-left&quot;&gt;&lt;div class=&quot;gc-owner&quot;&gt;&lt;div id=&quot;GCx720k2-avatar&quot; class=&quot;gc-avatar&quot;&gt;&lt;/div&gt;&lt;div class=&quot;gc-user&quot;&gt;151shi23&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;gc-divider&quot;&gt;/&lt;/div&gt;&lt;div class=&quot;gc-repo&quot;&gt;netease-mc-super-mcp&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;github-logo&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div id=&quot;GCx720k2-description&quot; class=&quot;gc-description&quot;&gt;Waiting for api.github.com...&lt;/div&gt;&lt;div class=&quot;gc-infobar&quot;&gt;&lt;div id=&quot;GCx720k2-stars&quot; class=&quot;gc-stars&quot;&gt;00K&lt;/div&gt;&lt;div id=&quot;GCx720k2-forks&quot; class=&quot;gc-forks&quot;&gt;0K&lt;/div&gt;&lt;div id=&quot;GCx720k2-license&quot; class=&quot;gc-license&quot;&gt;0K&lt;/div&gt;&lt;span id=&quot;GCx720k2-language&quot; class=&quot;gc-language&quot;&gt;Waiting...&lt;/span&gt;&lt;/div&gt;&lt;/a&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;架构&quot;&gt;架构&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/netease-mc-super-mcp/#%E6%9E%B6%E6%9E%84&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;div class=&quot;expressive-code&quot;&gt;&lt;figure class=&quot;frame&quot; data-language=&quot;text&quot;&gt;&lt;figcaption class=&quot;header&quot;&gt;&lt;/figcaption&gt;&lt;pre data-language=&quot;text&quot; class=&quot;wrap&quot; style=&quot;--ecMaxLine:68ch&quot;&gt;&lt;code&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;1&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;MCP 客户端&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot; style=&quot;--ecIndent:4ch&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;2&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span class=&quot;indent&quot;&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;    &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;│  stdio&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot; style=&quot;--ecIndent:4ch&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;3&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span class=&quot;indent&quot;&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;    &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;▼&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;4&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;netease-mc-super&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot; style=&quot;--ecIndent:4ch&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;5&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span class=&quot;indent&quot;&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;    &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;├── 官方 modsdk_mcp_server   39 tools   全平台   查 API / 生成 / 审查&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot; style=&quot;--ecIndent:4ch&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;6&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span class=&quot;indent&quot;&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;    &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;├── mcdk_stdio_bridge        运行时     Windows  启停 / 热重载 / 日志 / 截图&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot; style=&quot;--ecIndent:4ch&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;7&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span class=&quot;indent&quot;&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;    &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;└── 元工具                    6 tools    全平台   体检 / 台账 / 离线检索&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/code&gt;&lt;/pre&gt;&lt;div class=&quot;copy-btn-icon&quot;&gt;&lt;/div&gt;&lt;/figure&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;为什么需要它&quot;&gt;为什么需要它&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/netease-mc-super-mcp/#%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9C%80%E8%A6%81%E5%AE%83&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;官方 MCP 没有运行时能力&lt;/strong&gt;：不能启动游戏、读日志、执行代码，模型写完代码无从验证&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;社区工具需要自己拼 CLI&lt;/strong&gt;：会话、游标、退出码都要手管，模型很容易漏&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;多 MCP 并存时模型会选错&lt;/strong&gt;：工具分散在不同 server，路由依赖模型自觉&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;上下文会爆&lt;/strong&gt;：文档、日志、图片一多，工具清单就被挤出去了&lt;/li&gt;
+&lt;/ol&gt;&lt;p&gt;聚合层把「选哪个 server」变成「选哪个工具」，并让不可用的一层显式报错，而不是静默失败。&lt;/p&gt;&lt;/section&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;六个元工具&quot;&gt;六个元工具&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/netease-mc-super-mcp/#%E5%85%AD%E4%B8%AA%E5%85%83%E5%B7%A5%E5%85%B7&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;div class=&quot;table-wrapper&quot;&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;工具&lt;/th&gt;&lt;th&gt;作用&lt;/th&gt;&lt;th&gt;何时用&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;mc_capabilities&lt;/code&gt;&lt;/td&gt;&lt;td&gt;列出当前各层可用性与工具数&lt;/td&gt;&lt;td&gt;不确定有什么&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;mc_health&lt;/code&gt;&lt;/td&gt;&lt;td&gt;上游 / 工程 / mcdev / 台账体检&lt;/td&gt;&lt;td&gt;连不上、工具缺失&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;mc_preflight&lt;/code&gt;&lt;/td&gt;&lt;td&gt;静态检查：结构、uuid、Python 基线、端侧混用&lt;/td&gt;&lt;td&gt;写完代码&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;mc_ledger_add&lt;/code&gt;&lt;/td&gt;&lt;td&gt;把已查证的 API 写入 &lt;code&gt;docs/fact-ledger.md&lt;/code&gt;&lt;/td&gt;&lt;td&gt;每次查完 API&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;mc_ledger_check&lt;/code&gt;&lt;/td&gt;&lt;td&gt;校验代码调用是否都在台账中&lt;/td&gt;&lt;td&gt;交付前&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;mc_api_lookup_local&lt;/code&gt;&lt;/td&gt;&lt;td&gt;离线索引兜底检索&lt;/td&gt;&lt;td&gt;官方 MCP 不可用&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;运行时工具&quot;&gt;运行时工具&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/netease-mc-super-mcp/#%E8%BF%90%E8%A1%8C%E6%97%B6%E5%B7%A5%E5%85%B7&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;来自 &lt;code&gt;mcdk&lt;/code&gt; 桥接层：&lt;code&gt;execute_code&lt;/code&gt;、&lt;code&gt;get_latest_logs&lt;/code&gt;、&lt;code&gt;get_latest_error_logs&lt;/code&gt;、&lt;code&gt;reload_scripts&lt;/code&gt;、&lt;code&gt;reload_game&lt;/code&gt;、&lt;code&gt;capture_game_window&lt;/code&gt;、&lt;code&gt;mc_input&lt;/code&gt;、&lt;code&gt;mc_profiler&lt;/code&gt;。&lt;/p&gt;&lt;/section&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;快速开始&quot;&gt;快速开始&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/netease-mc-super-mcp/#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;div class=&quot;expressive-code&quot;&gt;&lt;figure class=&quot;frame&quot; data-language=&quot;bash&quot;&gt;&lt;figcaption class=&quot;header&quot;&gt;&lt;/figcaption&gt;&lt;pre data-language=&quot;bash&quot; class=&quot;wrap&quot; style=&quot;--ecMaxLine:89ch&quot;&gt;&lt;code&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;1&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span style=&quot;--0:#616972;--1:#99A0A6&quot;&gt;# 1. 准备官方 MCP&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;2&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span style=&quot;--0:#6F42C1;--1:#B392F0&quot;&gt;git&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;clone&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;https://github.com/MCNeteaseDevs/modsdk_mcp_server.git&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;3&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span style=&quot;--0:#005CC5;--1:#79B8FF&quot;&gt;cd&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;modsdk_mcp_server&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &amp;amp;&amp;amp; &lt;/span&gt;&lt;span style=&quot;--0:#6F42C1;--1:#B392F0&quot;&gt;python&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#005CC5;--1:#79B8FF&quot;&gt;-m&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;venv&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;.venv&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &amp;amp;&amp;amp; &lt;/span&gt;&lt;span style=&quot;--0:#6F42C1;--1:#B392F0&quot;&gt;.venv/bin/pip&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;install&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#005CC5;--1:#79B8FF&quot;&gt;-r&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;requirements.txt&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;4&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;
+&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;5&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span style=&quot;--0:#616972;--1:#99A0A6&quot;&gt;# 2. 本仓库&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;6&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span style=&quot;--0:#6F42C1;--1:#B392F0&quot;&gt;git&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;clone&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;https://github.com/151shi23/netease-mc-super-mcp.git&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;netease-mc-super&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;7&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span style=&quot;--0:#005CC5;--1:#79B8FF&quot;&gt;cd&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;netease-mc-super&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;8&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;
+&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;9&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span style=&quot;--0:#616972;--1:#99A0A6&quot;&gt;# 3. 自检（不启动服务）&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;10&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span style=&quot;--0:#005CC5;--1:#79B8FF&quot;&gt;.&lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;./modsdk_mcp_server/.venv/bin/python&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;super_mcp.py&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#005CC5;--1:#79B8FF&quot;&gt;--list&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/code&gt;&lt;/pre&gt;&lt;div class=&quot;copy-btn-icon&quot;&gt;&lt;/div&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;源码：&lt;a href=&quot;https://github.com/151shi23/netease-mc-super-mcp&quot; data-content-link-kind=&quot;external&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;github.com/151shi23/netease-mc-super-mcp&lt;/a&gt;&lt;/p&gt;&lt;/section&gt;</content:encoded></item><item><title>Drift Browser：带 AI 助手的轻量桌面浏览器</title><link>https://123a.qd.je/posts/drift-browser/</link><guid isPermaLink="true">https://123a.qd.je/posts/drift-browser/</guid><description>基于 Electron 33 + Chromium 的桌面浏览器，内置 AI Chat / Agent、侧载插件系统、标签分组、广告拦截与自动更新。</description><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;strong&gt;Drift Browser&lt;/strong&gt; 是我用 Electron + Chromium 做的一个桌面浏览器，主打轻量、可定制和 AI 集成。&lt;/p&gt;
+&lt;a id=&quot;GCp51g28-card&quot; class=&quot;card-github fetch-waiting no-styling&quot; href=&quot;https://github.com/151shi23/drift-browser&quot; target=&quot;_blank&quot;&gt;&lt;div class=&quot;gc-titlebar&quot;&gt;&lt;div class=&quot;gc-titlebar-left&quot;&gt;&lt;div class=&quot;gc-owner&quot;&gt;&lt;div id=&quot;GCp51g28-avatar&quot; class=&quot;gc-avatar&quot;&gt;&lt;/div&gt;&lt;div class=&quot;gc-user&quot;&gt;151shi23&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;gc-divider&quot;&gt;/&lt;/div&gt;&lt;div class=&quot;gc-repo&quot;&gt;drift-browser&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;github-logo&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div id=&quot;GCp51g28-description&quot; class=&quot;gc-description&quot;&gt;Waiting for api.github.com...&lt;/div&gt;&lt;div class=&quot;gc-infobar&quot;&gt;&lt;div id=&quot;GCp51g28-stars&quot; class=&quot;gc-stars&quot;&gt;00K&lt;/div&gt;&lt;div id=&quot;GCp51g28-forks&quot; class=&quot;gc-forks&quot;&gt;0K&lt;/div&gt;&lt;div id=&quot;GCp51g28-license&quot; class=&quot;gc-license&quot;&gt;0K&lt;/div&gt;&lt;span id=&quot;GCp51g28-language&quot; class=&quot;gc-language&quot;&gt;Waiting...&lt;/span&gt;&lt;/div&gt;&lt;/a&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;特性&quot;&gt;特性&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/drift-browser/#%E7%89%B9%E6%80%A7&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Electron 33 + Chromium&lt;/strong&gt;：现代化的桌面浏览器体验&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;深色 / 浅色主题&lt;/strong&gt;：自由切换，护眼舒适&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AI 集成&lt;/strong&gt;：内置 AI Chat 和 AI Agent，支持多模型配置&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;侧载插件系统&lt;/strong&gt;：无需重新打包即可扩展浏览器功能&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;内置插件&lt;/strong&gt;：GitHub 中文翻译、个性化定制（背景 / 颜色 / 布局 / CSS）&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;自动更新&lt;/strong&gt;：监控 GitHub Releases，自动下载并提醒安装&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;广告拦截&lt;/strong&gt;：内置广告和追踪器过滤&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;性能优化&lt;/strong&gt;：自适应性能调节器（APG），智能冻结后台标签页&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;多标签管理&lt;/strong&gt;：标签分组、垂直标签栏、分屏视图&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;其他&lt;/strong&gt;：隐身模式、内置 DocForge 文档编辑器、任务管理器、多搜索引擎、丰富快捷键&lt;/li&gt;
+&lt;/ul&gt;&lt;/section&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;安装&quot;&gt;安装&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/drift-browser/#%E5%AE%89%E8%A3%85&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;从 &lt;a href=&quot;https://github.com/151shi23/drift-browser/releases&quot; data-content-link-kind=&quot;external&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;Releases&lt;/a&gt; 下载：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;安装版&lt;/strong&gt;：&lt;code&gt;Drift-Setup-x.x.x.exe&lt;/code&gt;，推荐大多数用户&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;便携版&lt;/strong&gt;：&lt;code&gt;Drift-x.x.x.exe&lt;/code&gt;，免安装直接运行&lt;/li&gt;
+&lt;/ul&gt;&lt;/section&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;从源码开发&quot;&gt;从源码开发&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/drift-browser/#%E4%BB%8E%E6%BA%90%E7%A0%81%E5%BC%80%E5%8F%91&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;div class=&quot;expressive-code&quot;&gt;&lt;figure class=&quot;frame&quot; data-language=&quot;bash&quot;&gt;&lt;figcaption class=&quot;header&quot;&gt;&lt;/figcaption&gt;&lt;pre data-language=&quot;bash&quot; class=&quot;wrap&quot; style=&quot;--ecMaxLine:55ch&quot;&gt;&lt;code&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;1&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span style=&quot;--0:#6F42C1;--1:#B392F0&quot;&gt;git&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;clone&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;https://github.com/151shi23/drift-browser.git&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;2&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span style=&quot;--0:#005CC5;--1:#79B8FF&quot;&gt;cd&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;drift-browser&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;3&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span style=&quot;--0:#6F42C1;--1:#B392F0&quot;&gt;npm&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;install&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;4&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span style=&quot;--0:#6F42C1;--1:#B392F0&quot;&gt;npm&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;start&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt;      &lt;/span&gt;&lt;span style=&quot;--0:#616972;--1:#99A0A6&quot;&gt;# 开发模式&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;5&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span style=&quot;--0:#6F42C1;--1:#B392F0&quot;&gt;npm&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;run&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt; &lt;/span&gt;&lt;span style=&quot;--0:#032F62;--1:#9ECBFF&quot;&gt;build&lt;/span&gt;&lt;span style=&quot;--0:#24292E;--1:#E1E4E8&quot;&gt;  &lt;/span&gt;&lt;span style=&quot;--0:#616972;--1:#99A0A6&quot;&gt;# 打包构建&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/code&gt;&lt;/pre&gt;&lt;div class=&quot;copy-btn-icon&quot;&gt;&lt;/div&gt;&lt;/figure&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;section class=&quot;markdown-section&quot;&gt;&lt;h2 id=&quot;插件系统&quot;&gt;插件系统&lt;a class=&quot;anchor&quot; href=&quot;https://123a.qd.je/posts/drift-browser/#%E6%8F%92%E4%BB%B6%E7%B3%BB%E7%BB%9F&quot;&gt;&lt;span class=&quot;anchor-icon&quot; data-pagefind-ignore&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;在 &lt;code&gt;plugins/&lt;/code&gt; 目录放置符合规范的文件夹即可加载插件：&lt;/p&gt;&lt;div class=&quot;expressive-code&quot;&gt;&lt;figure class=&quot;frame&quot; data-language=&quot;text&quot;&gt;&lt;figcaption class=&quot;header&quot;&gt;&lt;/figcaption&gt;&lt;pre data-language=&quot;text&quot; class=&quot;wrap&quot; style=&quot;--ecMaxLine:43ch&quot;&gt;&lt;code&gt;&lt;div class=&quot;ec-line&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;1&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;plugins/&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot; style=&quot;--ecIndent:2ch&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;2&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span class=&quot;indent&quot;&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;  &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;my-plugin/&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot; style=&quot;--ecIndent:4ch&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;3&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span class=&quot;indent&quot;&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;    &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;drift-plugin.json    ← 插件清单（必需）&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot; style=&quot;--ecIndent:4ch&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;4&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span class=&quot;indent&quot;&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;    &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;renderer.js          ← 渲染进程入口（可选）&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot; style=&quot;--ecIndent:4ch&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;5&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span class=&quot;indent&quot;&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;    &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;index.js             ← 主进程入口（可选）&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot; style=&quot;--ecIndent:4ch&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;6&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span class=&quot;indent&quot;&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;    &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;inject.js            ← Webview 注入脚本（可选）&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ec-line&quot; style=&quot;--ecIndent:4ch&quot;&gt;&lt;div class=&quot;gutter&quot;&gt;&lt;div class=&quot;ln&quot; aria-hidden=&quot;true&quot;&gt;7&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;code&quot;&gt;&lt;span class=&quot;indent&quot;&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;    &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;--0:#24292e;--1:#e1e4e8&quot;&gt;locales/             ← 国际化文件（可选）&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/code&gt;&lt;/pre&gt;&lt;div class=&quot;copy-btn-icon&quot;&gt;&lt;/div&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;源码：&lt;a href=&quot;https://github.com/151shi23/drift-browser&quot; data-content-link-kind=&quot;external&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;github.com/151shi23/drift-browser&lt;/a&gt;&lt;/p&gt;&lt;/section&gt;</content:encoded></item></channel></rss>

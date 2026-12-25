@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh_CN">
+  <title>151shi23 的小站</title>
+  <subtitle>Minecraft 工具 · Android · 全栈开发</subtitle>
+  <link href="https://123a.qd.je/" rel="alternate" type="text/html"/>
+  <link href="https://123a.qd.je/atom.xml" rel="self" type="application/atom+xml"/>
+  <id>https://123a.qd.je/</id>
+  <updated>2026-12-25T00:00:00.000Z</updated>
+  <entry>
+    <title>你好，世界</title>
+    <link href="https://123a.qd.je/posts/welcome/" rel="alternate" type="text/html"/>
+    <id>https://123a.qd.je/posts/welcome/</id>
+    <published>2026-12-25T00:00:00.000Z</published>
+    <updated>2026-12-25T00:00:00.000Z</updated>
+    <summary>博客正式开张。先介绍一下我是谁、在做什么，以及这个小站以后会写些什么。</summary>
+    <content type="html"><![CDATA[<p>欢迎来到我的小站。我是 <strong>151shi23</strong>，一名 Minecraft 工具与 AI 开发者，平时独立做一些 Android、全栈和 MCP 方向的项目。</p>
+<section class="markdown-section"><h2 id="这里会写什么">这里会写什么<a class="anchor" href="https://123a.qd.je/posts/welcome/#%E8%BF%99%E9%87%8C%E4%BC%9A%E5%86%99%E4%BB%80%E4%B9%88"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><ul>
+<li><strong>项目笔记</strong>：AshenFlame Foundry、Qlillil、烬火社区这些项目是怎么做的、踩过哪些坑</li>
+<li><strong>技术折腾</strong>：Android / Kotlin / Next.js / Python / MCP 相关</li>
+<li><strong>日常随笔</strong>：想到什么写什么</li>
+</ul></section>
+<section class="markdown-section"><h2 id="最近在做的项目">最近在做的项目<a class="anchor" href="https://123a.qd.je/posts/welcome/#%E6%9C%80%E8%BF%91%E5%9C%A8%E5%81%9A%E7%9A%84%E9%A1%B9%E7%9B%AE"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><div class="table-wrapper">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>项目</th><th>一句话介绍</th></tr></thead><tbody><tr><td><strong>AshenFlame Foundry</strong></td><td>我的世界安卓工具箱：存档导出 OBJ、3D 预览、贴图导出，全程离线</td></tr><tr><td><strong>Qlillil</strong></td><td>克制、轻快的第三方哔哩哔哩安卓客户端</td></tr><tr><td><strong>烬火社区</strong></td><td>全栈社区引擎：论坛 / 频道 / 实时群聊 / 插件生态</td></tr><tr><td><strong>NetEase Minecraft Super MCP</strong></td><td>网易 ModSDK 官方 MCP + 运行时桥接聚合层</td></tr></tbody></table></div><p>更多内容可以去 <a href="https://123a.qd.je/projects/" data-content-link-kind="internal">项目页</a> 或我的 <a href="https://github.com/151shi23" data-content-link-kind="external" target="_blank" rel="nofollow noopener noreferrer">GitHub</a> 看看。</p><p>这个站用 <a href="https://github.com/matsuzaka-yuki/Mizuki" data-content-link-kind="external" target="_blank" rel="nofollow noopener noreferrer">Mizuki</a> 主题搭建，基于 Astro，纯静态部署在 Cloudflare Pages 上。后面会慢慢把内容填满。</p></section>]]></content>
+    <author><name>151shi23</name></author>
+    <category term="生活"/>
+  </entry>
+  <entry>
+    <title>AshenFlame Foundry：把 Minecraft 存档导出成 3D 模型的安卓工具箱</title>
+    <link href="https://123a.qd.je/posts/ashenflame-foundry/" rel="alternate" type="text/html"/>
+    <id>https://123a.qd.je/posts/ashenflame-foundry/</id>
+    <published>2026-12-24T00:00:00.000Z</published>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <summary>我的世界网易版 / Java / 基岩版安卓工具箱，47 个本地工具 + 132 个网页入口，存档转 OBJ、3D 预览、贴图导出，全程离线。</summary>
+    <content type="html"><![CDATA[<p><strong>AshenFlame Foundry（烬火工具箱）</strong> 是我做的一个 Minecraft 安卓工具箱：在手机上就能把存档里的建筑导出成 OBJ + MTL + 贴图，直接拖进 Blender / Prisma3D / C4D。</p>
+<a id="GC6kemvu-card" class="card-github fetch-waiting no-styling" href="https://github.com/151shi23/AshenFlameFoundry" target="_blank"><div class="gc-titlebar"><div class="gc-titlebar-left"><div class="gc-owner"><div id="GC6kemvu-avatar" class="gc-avatar"></div><div class="gc-user">151shi23</div></div><div class="gc-divider">/</div><div class="gc-repo">AshenFlameFoundry</div></div><div class="github-logo"></div></div><div id="GC6kemvu-description" class="gc-description">Waiting for api.github.com...</div><div class="gc-infobar"><div id="GC6kemvu-stars" class="gc-stars">00K</div><div id="GC6kemvu-forks" class="gc-forks">0K</div><div id="GC6kemvu-license" class="gc-license">0K</div><span id="GC6kemvu-language" class="gc-language">Waiting...</span></div></a>
+<section class="markdown-section"><h2 id="它能做什么">它能做什么<a class="anchor" href="https://123a.qd.je/posts/ashenflame-foundry/#%E5%AE%83%E8%83%BD%E5%81%9A%E4%BB%80%E4%B9%88"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><ul>
+<li><strong>框选即导出</strong>：在存档里拉一个长方体，只导这一块；坐标、维度、缩放都可调</li>
+<li><strong>带贴图</strong>：输出 OBJ + MTL + PNG，模型和材质一起打包</li>
+<li><strong>三种存档</strong>：Java 版、基岩版、网易版，自动识别格式并解密</li>
+<li><strong>模组地图</strong>：装了模组的存档也能转，认不出的方块按占位处理，不中断导出</li>
+<li><strong>内置预览</strong>：导出前先在手机上转一圈，确认没问题再打包</li>
+<li><strong>全程离线</strong>：转换在设备本地完成，存档不出手机</li>
+</ul><blockquote>
+<p>转换只读存档，不改原文件。导出结果落在「下载」目录，是一个可直接解压的 ZIP。</p>
+</blockquote></section>
+<section class="markdown-section"><h2 id="工具箱里有什么">工具箱里有什么<a class="anchor" href="https://123a.qd.je/posts/ashenflame-foundry/#%E5%B7%A5%E5%85%B7%E7%AE%B1%E9%87%8C%E6%9C%89%E4%BB%80%E4%B9%88"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><p>按代码登记表逐行统计：<strong>47 个本地工具 + 132 条网页入口，合计 179 项</strong>。</p><div class="table-wrapper">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>类目</th><th>数量</th><th>代表工具</th></tr></thead><tbody><tr><td>存档 · 导出 · 转换</td><td>6</td><td>存档导出、网易存档解密、基岩 → Java、真实世界生成</td></tr><tr><td>建模 · 预览 · 模型工具</td><td>11</td><td>3D 预览、AR 实景摆放、蓝图中心、图片转模型、皮肤工作室</td></tr><tr><td>材质 · 资源</td><td>4</td><td>基岩材质包转 Java、Java 材质包转基岩、资源广场</td></tr><tr><td>玩机 · 系统 · 安全</td><td>9</td><td>基岩版启动器、搞机工具箱、文件保险箱、安全守护</td></tr><tr><td>音频 · 视频 · 图像</td><td>8</td><td>本地播放器、音乐播放器、视频剪辑、GIF 工具</td></tr><tr><td>创作 · AI · 其他</td><td>9</td><td>AI 动画助手、动作捕捉、Blender 渲染、串词工具箱</td></tr></tbody></table></div></section>
+<section class="markdown-section"><h2 id="快速上手">快速上手<a class="anchor" href="https://123a.qd.je/posts/ashenflame-foundry/#%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><ol>
+<li>从 <a href="https://github.com/151shi23/AshenFlameFoundry/releases" data-content-link-kind="external" target="_blank" rel="nofollow noopener noreferrer">Releases</a> 装最新版</li>
+<li>选存档文件夹（支持 Shizuku 直读 <code>Android/data</code>）</li>
+<li>填 <code>X Y Z</code> 框选，选对<strong>维度</strong></li>
+<li>点「开始导出」→ 得到 OBJ + MTL + 贴图，可打包 ZIP 到「下载」</li>
+</ol></section>
+<section class="markdown-section"><h2 id="相关链接">相关链接<a class="anchor" href="https://123a.qd.je/posts/ashenflame-foundry/#%E7%9B%B8%E5%85%B3%E9%93%BE%E6%8E%A5"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><ul>
+<li>主仓库：<a href="https://github.com/151shi23/AshenFlameFoundry" data-content-link-kind="external" target="_blank" rel="nofollow noopener noreferrer">AshenFlameFoundry</a></li>
+<li>官方文档：<a href="https://151shi23.github.io/AshenFlameFoundry-Docs/" data-content-link-kind="external" target="_blank" rel="nofollow noopener noreferrer">151shi23.github.io/AshenFlameFoundry-Docs</a>（150 页，每个功能一页）</li>
+<li>官网：<a href="https://151shi23.github.io/ACE-.github.io/" data-content-link-kind="external" target="_blank" rel="nofollow noopener noreferrer">ACE-.github.io</a></li>
+<li>资源广场：<a href="https://github.com/151shi23/MinewaysMobile-Resources" data-content-link-kind="external" target="_blank" rel="nofollow noopener noreferrer">MinewaysMobile-Resources</a></li>
+</ul><p>项目还在持续更新，欢迎提 Issue / PR。</p></section>]]></content>
+    <author><name>151shi23</name></author>
+    <category term="项目"/>
+  </entry>
+  <entry>
+    <title>Qlillil：一个克制、轻快的第三方哔哩哔哩安卓客户端</title>
+    <link href="https://123a.qd.je/posts/qlillil/" rel="alternate" type="text/html"/>
+    <id>https://123a.qd.je/posts/qlillil/</id>
+    <published>2026-12-22T00:00:00.000Z</published>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <summary>Kotlin + Jetpack Compose 写的第三方 B 站客户端，只有推荐、动态、搜索、播放、互动和设置，没有大会员、购物、直播。</summary>
+    <content type="html"><![CDATA[<p><strong>Qlillil</strong> 是我写的一个第三方哔哩哔哩安卓客户端。做它的原因很简单：只想看视频，自己挑着看。</p>
+<a id="GCpo5jva-card" class="card-github fetch-waiting no-styling" href="https://github.com/151shi23/Qlillil" target="_blank"><div class="gc-titlebar"><div class="gc-titlebar-left"><div class="gc-owner"><div id="GCpo5jva-avatar" class="gc-avatar"></div><div class="gc-user">151shi23</div></div><div class="gc-divider">/</div><div class="gc-repo">Qlillil</div></div><div class="github-logo"></div></div><div id="GCpo5jva-description" class="gc-description">Waiting for api.github.com...</div><div class="gc-infobar"><div id="GCpo5jva-stars" class="gc-stars">00K</div><div id="GCpo5jva-forks" class="gc-forks">0K</div><div id="GCpo5jva-license" class="gc-license">0K</div><span id="GCpo5jva-language" class="gc-language">Waiting...</span></div></a>
+<blockquote>
+<p>没有大会员入口，没有购物，没有频道，没有直播。</p>
+</blockquote>
+<section class="markdown-section"><h2 id="为什么是-qlillil">为什么是 Qlillil<a class="anchor" href="https://123a.qd.je/posts/qlillil/#%E4%B8%BA%E4%BB%80%E4%B9%88%E6%98%AF-qlillil"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><ul>
+<li><strong>干净</strong>：只有推荐、动态、搜索、播放、互动、设置，没有多余入口</li>
+<li><strong>好看</strong>：粉紫渐变创作者名片、沉浸式播放页、双列封面网格</li>
+<li><strong>省流</strong>：本地缓存 + 离线视频缓存，看过的不再重复下载；支持只连 Wi-Fi 时缓存</li>
+<li><strong>顺手</strong>：长按点赞一键三连、评论楼中楼、UP 主页直接关注</li>
+<li><strong>原生</strong>：Kotlin + Jetpack Compose，无跨平台壳，启动快、动画顺</li>
+</ul></section>
+<section class="markdown-section"><h2 id="功能一览">功能一览<a class="anchor" href="https://123a.qd.je/posts/qlillil/#%E5%8A%9F%E8%83%BD%E4%B8%80%E8%A7%88"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><div class="table-wrapper">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>模块</th><th>能力</th></tr></thead><tbody><tr><td>推荐</td><td>双列网格、下拉 / 顶栏刷新、自动翻页、已缓存角标</td></tr><tr><td>动态</td><td>竖刷关注动态、游标分页、点赞、一键三连、未登录引导</td></tr><tr><td>搜索</td><td>视频 / 创作者两分类，热门关键词与本地搜索历史</td></tr><tr><td>创作者主页</td><td>名片、关注 / 取关 / 互关、投稿网格、最新 / 最热切换</td></tr><tr><td>播放</td><td>Media3 MP4、全屏横屏、自绘弹幕、清晰度、分 P</td></tr><tr><td>互动</td><td>点赞、投币、收藏、一键三连、评论、楼中楼、回复、分享</td></tr><tr><td>离线缓存</td><td>单视频缓存、进度显示、自动预缓存、仅 Wi-Fi、2GB 上限</td></tr><tr><td>账号</td><td>官方扫码登录 / 退出，不收集账号密码</td></tr></tbody></table></div></section>
+<section class="markdown-section"><h2 id="技术栈">技术栈<a class="anchor" href="https://123a.qd.je/posts/qlillil/#%E6%8A%80%E6%9C%AF%E6%A0%88"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><div class="table-wrapper">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>层</th><th>选型</th></tr></thead><tbody><tr><td>语言</td><td>Kotlin</td></tr><tr><td>UI</td><td>Jetpack Compose + Material 3</td></tr><tr><td>播放</td><td>Media3 ExoPlayer</td></tr><tr><td>网络</td><td>OkHttp + Kotlin Coroutines</td></tr><tr><td>二维码</td><td>ZXing</td></tr><tr><td>构建</td><td>Gradle 8.14.5 / AGP 8.13.2</td></tr></tbody></table></div><p>依赖刻意保持精简，没有引入 Retrofit、序列化框架、图片加载库、Room、Navigation 或依赖注入框架。</p></section>
+<section class="markdown-section"><h2 id="已知限制">已知限制<a class="anchor" href="https://123a.qd.je/posts/qlillil/#%E5%B7%B2%E7%9F%A5%E9%99%90%E5%88%B6"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><ul>
+<li>仅支持 MP4 渐进流，不做 1080P+ / 4K / DASH</li>
+<li>弹幕最多拉取前 3 段（约 18 分钟），不支持发送弹幕</li>
+<li>评论支持楼中楼展示与回复，不支持删除、举报</li>
+<li>无深浅色主题切换；播放页固定深色，其余固定浅色</li>
+</ul></section>
+<section class="markdown-section"><h2 id="安装">安装<a class="anchor" href="https://123a.qd.je/posts/qlillil/#%E5%AE%89%E8%A3%85"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><p>去 <a href="https://github.com/151shi23/Qlillil/releases" data-content-link-kind="external" target="_blank" rel="nofollow noopener noreferrer">Releases</a> 下载 <code>app-debug.apk</code>，要求 Android 8.0（API 24）及以上。</p><div class="expressive-code"><figure class="frame" data-language="bash"><figcaption class="header"></figcaption><pre data-language="bash" class="wrap" style="--ecMaxLine:28ch"><code><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">1</div></div><div class="code"><span style="--0:#6F42C1;--1:#B392F0">adb</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">install</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#005CC5;--1:#79B8FF">-r</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">app-debug.apk</span></div></div></code></pre><div class="copy-btn-icon"></div></figure></div><p>源码：<a href="https://github.com/151shi23/Qlillil" data-content-link-kind="external" target="_blank" rel="nofollow noopener noreferrer">github.com/151shi23/Qlillil</a></p></section>]]></content>
+    <author><name>151shi23</name></author>
+    <category term="项目"/>
+  </entry>
+  <entry>
+    <title>烬火社区 JinHuo Community：从论坛到全栈社区引擎</title>
+    <link href="https://123a.qd.je/posts/jinhuo-community/" rel="alternate" type="text/html"/>
+    <id>https://123a.qd.je/posts/jinhuo-community/</id>
+    <published>2026-12-20T00:00:00.000Z</published>
+    <updated>2026-12-20T00:00:00.000Z</updated>
+    <summary>一个面向游戏玩家与创作者的全栈社区平台：论坛、频道、实时群聊、游戏工坊、插件生态、赛事引擎与 AEGIS 智能安全防护。</summary>
+    <content type="html"><![CDATA[<p><strong>烬火社区（JinHuo Community）</strong> 是我在做的一个全栈社区平台。它不只是一个论坛：在帖子、频道、实时群聊之上，还叠加了游戏工坊与成绩反作弊、插件运行时、赛事引擎、AI 助手、主题商店、虚拟经济与多层次安全体系。</p>
+<a id="GCf5gp9n-card" class="card-github fetch-waiting no-styling" href="https://github.com/151shi23/jinhuo-community" target="_blank"><div class="gc-titlebar"><div class="gc-titlebar-left"><div class="gc-owner"><div id="GCf5gp9n-avatar" class="gc-avatar"></div><div class="gc-user">151shi23</div></div><div class="gc-divider">/</div><div class="gc-repo">jinhuo-community</div></div><div class="github-logo"></div></div><div id="GCf5gp9n-description" class="gc-description">Waiting for api.github.com...</div><div class="gc-infobar"><div id="GCf5gp9n-stars" class="gc-stars">00K</div><div id="GCf5gp9n-forks" class="gc-forks">0K</div><div id="GCf5gp9n-license" class="gc-license">0K</div><span id="GCf5gp9n-language" class="gc-language">Waiting...</span></div></a>
+<blockquote>
+<p>不诱于誉，不恐于诽，率道而行，端然正己。
+——《荀子·非十二子》</p>
+</blockquote>
+<section class="markdown-section"><h2 id="规模数据">规模数据<a class="anchor" href="https://123a.qd.je/posts/jinhuo-community/#%E8%A7%84%E6%A8%A1%E6%95%B0%E6%8D%AE"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><div class="table-wrapper">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>指标</th><th>数量</th></tr></thead><tbody><tr><td>页面路由</td><td>151</td></tr><tr><td>API 端点</td><td>423</td></tr><tr><td>数据表</td><td>294</td></tr><tr><td>UI 组件文件</td><td>122</td></tr><tr><td>核心工具模块</td><td>80+</td></tr><tr><td>可处罚功能（AEGIS）</td><td>25</td></tr><tr><td>插件钩子</td><td>30+</td></tr><tr><td>主题可调参数</td><td>100+</td></tr><tr><td>赛事赛制</td><td>4</td></tr><tr><td>管理后台页面</td><td>30</td></tr></tbody></table></div></section>
+<section class="markdown-section"><h2 id="技术架构">技术架构<a class="anchor" href="https://123a.qd.je/posts/jinhuo-community/#%E6%8A%80%E6%9C%AF%E6%9E%B6%E6%9E%84"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><ul>
+<li>基于 <strong>Next.js 16 App Router</strong>，前后端同仓、同端口部署</li>
+<li>页面与 API 跑在 Next.js（默认 <code>5000</code> 端口）</li>
+<li>实时能力（群聊、在线状态、Minecraft TCP 桥接）由 <code>server.js</code> 的 Express + <code>ws</code> 提供，与 HTTP 同端口</li>
+<li>数据库为 <strong>PostgreSQL</strong>，统一通过 Drizzle ORM 访问</li>
+<li>桌面端（侧边栏 + 主内容 + 右侧面板）与移动端（底部导航 + 单列）两套布局自动切换，断点 <code>1024px</code></li>
+</ul></section>
+<section class="markdown-section"><h2 id="功能模块">功能模块<a class="anchor" href="https://123a.qd.je/posts/jinhuo-community/#%E5%8A%9F%E8%83%BD%E6%A8%A1%E5%9D%97"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><ul>
+<li><strong>社区与内容</strong>：分区 / 分类 / 话题、Markdown 发帖、评论盖楼、精选置顶、举报与评审团仲裁、帖子装扮</li>
+<li><strong>频道</strong>：频道组 → 频道 → 子频道三级结构，成员、角色、邀请、公告；付费频道 Pro 支持订阅与商品订单</li>
+<li><strong>实时群聊与私信</strong>：WebSocket 实时收发、在线用户、已读状态、私信与通知</li>
+<li><strong>内容频道</strong>：小说（卷章 / 打赏 / 审核）、新闻、更多内容模块</li>
+<li><strong>游戏工坊</strong>：成绩反作弊、赛事引擎（单败 / 双败 / 瑞士 / 小组循环）</li>
+<li><strong>插件生态</strong>：30+ 插件钩子，主题商店 3.0</li>
+<li><strong>AEGIS</strong>：覆盖发帖、评论、AI、支付、游戏等 25 项功能的智能安全防护</li>
+</ul></section>
+<section class="markdown-section"><h2 id="仓库">仓库<a class="anchor" href="https://123a.qd.je/posts/jinhuo-community/#%E4%BB%93%E5%BA%93"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><p>公开镜像版本，密钥、生产域名与管理员账号均已替换为占位符，部署前请阅读仓库里的安全与配置说明。</p><ul>
+<li>GitHub：<a href="https://github.com/151shi23/jinhuo-community" data-content-link-kind="external" target="_blank" rel="nofollow noopener noreferrer">151shi23/jinhuo-community</a></li>
+</ul></section>]]></content>
+    <author><name>151shi23</name></author>
+    <category term="项目"/>
+  </entry>
+  <entry>
+    <title>NetEase Minecraft Super MCP：把官方 MCP 和运行时桥接起来</title>
+    <link href="https://123a.qd.je/posts/netease-mc-super-mcp/" rel="alternate" type="text/html"/>
+    <id>https://123a.qd.je/posts/netease-mc-super-mcp/</id>
+    <published>2026-12-18T00:00:00.000Z</published>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <summary>把网易《我的世界》ModSDK 官方 MCP 与社区运行时工具聚合成单一 stdio 入口，并补上体检、台账、离线检索六个元工具。</summary>
+    <content type="html"><![CDATA[<p><strong>NetEase Minecraft Super MCP</strong> 是一个 stdio MCP 服务，把<strong>网易《我的世界》中国版 ModSDK 官方 MCP</strong> 与<strong>社区运行时工具</strong>聚合成单一入口。</p>
+<p>官方 MCP 能保证「写对」，但不碰运行时；社区工具能「跑通」，但模型往往不知道何时该用。这个项目把两者放进同一个工具命名空间，并补上体检、台账、离线兜底六个元工具。</p>
+<a id="GCx720k2-card" class="card-github fetch-waiting no-styling" href="https://github.com/151shi23/netease-mc-super-mcp" target="_blank"><div class="gc-titlebar"><div class="gc-titlebar-left"><div class="gc-owner"><div id="GCx720k2-avatar" class="gc-avatar"></div><div class="gc-user">151shi23</div></div><div class="gc-divider">/</div><div class="gc-repo">netease-mc-super-mcp</div></div><div class="github-logo"></div></div><div id="GCx720k2-description" class="gc-description">Waiting for api.github.com...</div><div class="gc-infobar"><div id="GCx720k2-stars" class="gc-stars">00K</div><div id="GCx720k2-forks" class="gc-forks">0K</div><div id="GCx720k2-license" class="gc-license">0K</div><span id="GCx720k2-language" class="gc-language">Waiting...</span></div></a>
+<section class="markdown-section"><h2 id="架构">架构<a class="anchor" href="https://123a.qd.je/posts/netease-mc-super-mcp/#%E6%9E%B6%E6%9E%84"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><div class="expressive-code"><figure class="frame" data-language="text"><figcaption class="header"></figcaption><pre data-language="text" class="wrap" style="--ecMaxLine:68ch"><code><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">1</div></div><div class="code"><span style="--0:#24292e;--1:#e1e4e8">MCP 客户端</span></div></div><div class="ec-line" style="--ecIndent:4ch"><div class="gutter"><div class="ln" aria-hidden="true">2</div></div><div class="code"><span class="indent"><span style="--0:#24292e;--1:#e1e4e8">    </span></span><span style="--0:#24292e;--1:#e1e4e8">│  stdio</span></div></div><div class="ec-line" style="--ecIndent:4ch"><div class="gutter"><div class="ln" aria-hidden="true">3</div></div><div class="code"><span class="indent"><span style="--0:#24292e;--1:#e1e4e8">    </span></span><span style="--0:#24292e;--1:#e1e4e8">▼</span></div></div><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">4</div></div><div class="code"><span style="--0:#24292e;--1:#e1e4e8">netease-mc-super</span></div></div><div class="ec-line" style="--ecIndent:4ch"><div class="gutter"><div class="ln" aria-hidden="true">5</div></div><div class="code"><span class="indent"><span style="--0:#24292e;--1:#e1e4e8">    </span></span><span style="--0:#24292e;--1:#e1e4e8">├── 官方 modsdk_mcp_server   39 tools   全平台   查 API / 生成 / 审查</span></div></div><div class="ec-line" style="--ecIndent:4ch"><div class="gutter"><div class="ln" aria-hidden="true">6</div></div><div class="code"><span class="indent"><span style="--0:#24292e;--1:#e1e4e8">    </span></span><span style="--0:#24292e;--1:#e1e4e8">├── mcdk_stdio_bridge        运行时     Windows  启停 / 热重载 / 日志 / 截图</span></div></div><div class="ec-line" style="--ecIndent:4ch"><div class="gutter"><div class="ln" aria-hidden="true">7</div></div><div class="code"><span class="indent"><span style="--0:#24292e;--1:#e1e4e8">    </span></span><span style="--0:#24292e;--1:#e1e4e8">└── 元工具                    6 tools    全平台   体检 / 台账 / 离线检索</span></div></div></code></pre><div class="copy-btn-icon"></div></figure></div></section>
+<section class="markdown-section"><h2 id="为什么需要它">为什么需要它<a class="anchor" href="https://123a.qd.je/posts/netease-mc-super-mcp/#%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9C%80%E8%A6%81%E5%AE%83"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><ol>
+<li><strong>官方 MCP 没有运行时能力</strong>：不能启动游戏、读日志、执行代码，模型写完代码无从验证</li>
+<li><strong>社区工具需要自己拼 CLI</strong>：会话、游标、退出码都要手管，模型很容易漏</li>
+<li><strong>多 MCP 并存时模型会选错</strong>：工具分散在不同 server，路由依赖模型自觉</li>
+<li><strong>上下文会爆</strong>：文档、日志、图片一多，工具清单就被挤出去了</li>
+</ol><p>聚合层把「选哪个 server」变成「选哪个工具」，并让不可用的一层显式报错，而不是静默失败。</p></section>
+<section class="markdown-section"><h2 id="六个元工具">六个元工具<a class="anchor" href="https://123a.qd.je/posts/netease-mc-super-mcp/#%E5%85%AD%E4%B8%AA%E5%85%83%E5%B7%A5%E5%85%B7"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><div class="table-wrapper">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>工具</th><th>作用</th><th>何时用</th></tr></thead><tbody><tr><td><code>mc_capabilities</code></td><td>列出当前各层可用性与工具数</td><td>不确定有什么</td></tr><tr><td><code>mc_health</code></td><td>上游 / 工程 / mcdev / 台账体检</td><td>连不上、工具缺失</td></tr><tr><td><code>mc_preflight</code></td><td>静态检查：结构、uuid、Python 基线、端侧混用</td><td>写完代码</td></tr><tr><td><code>mc_ledger_add</code></td><td>把已查证的 API 写入 <code>docs/fact-ledger.md</code></td><td>每次查完 API</td></tr><tr><td><code>mc_ledger_check</code></td><td>校验代码调用是否都在台账中</td><td>交付前</td></tr><tr><td><code>mc_api_lookup_local</code></td><td>离线索引兜底检索</td><td>官方 MCP 不可用</td></tr></tbody></table></div></section>
+<section class="markdown-section"><h2 id="运行时工具">运行时工具<a class="anchor" href="https://123a.qd.je/posts/netease-mc-super-mcp/#%E8%BF%90%E8%A1%8C%E6%97%B6%E5%B7%A5%E5%85%B7"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><p>来自 <code>mcdk</code> 桥接层：<code>execute_code</code>、<code>get_latest_logs</code>、<code>get_latest_error_logs</code>、<code>reload_scripts</code>、<code>reload_game</code>、<code>capture_game_window</code>、<code>mc_input</code>、<code>mc_profiler</code>。</p></section>
+<section class="markdown-section"><h2 id="快速开始">快速开始<a class="anchor" href="https://123a.qd.je/posts/netease-mc-super-mcp/#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><div class="expressive-code"><figure class="frame" data-language="bash"><figcaption class="header"></figcaption><pre data-language="bash" class="wrap" style="--ecMaxLine:89ch"><code><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">1</div></div><div class="code"><span style="--0:#616972;--1:#99A0A6"># 1. 准备官方 MCP</span></div></div><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">2</div></div><div class="code"><span style="--0:#6F42C1;--1:#B392F0">git</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">clone</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">https://github.com/MCNeteaseDevs/modsdk_mcp_server.git</span></div></div><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">3</div></div><div class="code"><span style="--0:#005CC5;--1:#79B8FF">cd</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">modsdk_mcp_server</span><span style="--0:#24292E;--1:#E1E4E8"> &amp;&amp; </span><span style="--0:#6F42C1;--1:#B392F0">python</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#005CC5;--1:#79B8FF">-m</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">venv</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">.venv</span><span style="--0:#24292E;--1:#E1E4E8"> &amp;&amp; </span><span style="--0:#6F42C1;--1:#B392F0">.venv/bin/pip</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">install</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#005CC5;--1:#79B8FF">-r</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">requirements.txt</span></div></div><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">4</div></div><div class="code">
+</div></div><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">5</div></div><div class="code"><span style="--0:#616972;--1:#99A0A6"># 2. 本仓库</span></div></div><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">6</div></div><div class="code"><span style="--0:#6F42C1;--1:#B392F0">git</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">clone</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">https://github.com/151shi23/netease-mc-super-mcp.git</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">netease-mc-super</span></div></div><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">7</div></div><div class="code"><span style="--0:#005CC5;--1:#79B8FF">cd</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">netease-mc-super</span></div></div><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">8</div></div><div class="code">
+</div></div><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">9</div></div><div class="code"><span style="--0:#616972;--1:#99A0A6"># 3. 自检（不启动服务）</span></div></div><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">10</div></div><div class="code"><span style="--0:#005CC5;--1:#79B8FF">.</span><span style="--0:#032F62;--1:#9ECBFF">./modsdk_mcp_server/.venv/bin/python</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">super_mcp.py</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#005CC5;--1:#79B8FF">--list</span></div></div></code></pre><div class="copy-btn-icon"></div></figure></div><p>源码：<a href="https://github.com/151shi23/netease-mc-super-mcp" data-content-link-kind="external" target="_blank" rel="nofollow noopener noreferrer">github.com/151shi23/netease-mc-super-mcp</a></p></section>]]></content>
+    <author><name>151shi23</name></author>
+    <category term="项目"/>
+  </entry>
+  <entry>
+    <title>Drift Browser：带 AI 助手的轻量桌面浏览器</title>
+    <link href="https://123a.qd.je/posts/drift-browser/" rel="alternate" type="text/html"/>
+    <id>https://123a.qd.je/posts/drift-browser/</id>
+    <published>2026-12-16T00:00:00.000Z</published>
+    <updated>2026-12-16T00:00:00.000Z</updated>
+    <summary>基于 Electron 33 + Chromium 的桌面浏览器，内置 AI Chat / Agent、侧载插件系统、标签分组、广告拦截与自动更新。</summary>
+    <content type="html"><![CDATA[<p><strong>Drift Browser</strong> 是我用 Electron + Chromium 做的一个桌面浏览器，主打轻量、可定制和 AI 集成。</p>
+<a id="GCp51g28-card" class="card-github fetch-waiting no-styling" href="https://github.com/151shi23/drift-browser" target="_blank"><div class="gc-titlebar"><div class="gc-titlebar-left"><div class="gc-owner"><div id="GCp51g28-avatar" class="gc-avatar"></div><div class="gc-user">151shi23</div></div><div class="gc-divider">/</div><div class="gc-repo">drift-browser</div></div><div class="github-logo"></div></div><div id="GCp51g28-description" class="gc-description">Waiting for api.github.com...</div><div class="gc-infobar"><div id="GCp51g28-stars" class="gc-stars">00K</div><div id="GCp51g28-forks" class="gc-forks">0K</div><div id="GCp51g28-license" class="gc-license">0K</div><span id="GCp51g28-language" class="gc-language">Waiting...</span></div></a>
+<section class="markdown-section"><h2 id="特性">特性<a class="anchor" href="https://123a.qd.je/posts/drift-browser/#%E7%89%B9%E6%80%A7"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><ul>
+<li><strong>Electron 33 + Chromium</strong>：现代化的桌面浏览器体验</li>
+<li><strong>深色 / 浅色主题</strong>：自由切换，护眼舒适</li>
+<li><strong>AI 集成</strong>：内置 AI Chat 和 AI Agent，支持多模型配置</li>
+<li><strong>侧载插件系统</strong>：无需重新打包即可扩展浏览器功能</li>
+<li><strong>内置插件</strong>：GitHub 中文翻译、个性化定制（背景 / 颜色 / 布局 / CSS）</li>
+<li><strong>自动更新</strong>：监控 GitHub Releases，自动下载并提醒安装</li>
+<li><strong>广告拦截</strong>：内置广告和追踪器过滤</li>
+<li><strong>性能优化</strong>：自适应性能调节器（APG），智能冻结后台标签页</li>
+<li><strong>多标签管理</strong>：标签分组、垂直标签栏、分屏视图</li>
+<li><strong>其他</strong>：隐身模式、内置 DocForge 文档编辑器、任务管理器、多搜索引擎、丰富快捷键</li>
+</ul></section>
+<section class="markdown-section"><h2 id="安装">安装<a class="anchor" href="https://123a.qd.je/posts/drift-browser/#%E5%AE%89%E8%A3%85"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><p>从 <a href="https://github.com/151shi23/drift-browser/releases" data-content-link-kind="external" target="_blank" rel="nofollow noopener noreferrer">Releases</a> 下载：</p><ul>
+<li><strong>安装版</strong>：<code>Drift-Setup-x.x.x.exe</code>，推荐大多数用户</li>
+<li><strong>便携版</strong>：<code>Drift-x.x.x.exe</code>，免安装直接运行</li>
+</ul></section>
+<section class="markdown-section"><h2 id="从源码开发">从源码开发<a class="anchor" href="https://123a.qd.je/posts/drift-browser/#%E4%BB%8E%E6%BA%90%E7%A0%81%E5%BC%80%E5%8F%91"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><div class="expressive-code"><figure class="frame" data-language="bash"><figcaption class="header"></figcaption><pre data-language="bash" class="wrap" style="--ecMaxLine:55ch"><code><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">1</div></div><div class="code"><span style="--0:#6F42C1;--1:#B392F0">git</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">clone</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">https://github.com/151shi23/drift-browser.git</span></div></div><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">2</div></div><div class="code"><span style="--0:#005CC5;--1:#79B8FF">cd</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">drift-browser</span></div></div><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">3</div></div><div class="code"><span style="--0:#6F42C1;--1:#B392F0">npm</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">install</span></div></div><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">4</div></div><div class="code"><span style="--0:#6F42C1;--1:#B392F0">npm</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">start</span><span style="--0:#24292E;--1:#E1E4E8">      </span><span style="--0:#616972;--1:#99A0A6"># 开发模式</span></div></div><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">5</div></div><div class="code"><span style="--0:#6F42C1;--1:#B392F0">npm</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">run</span><span style="--0:#24292E;--1:#E1E4E8"> </span><span style="--0:#032F62;--1:#9ECBFF">build</span><span style="--0:#24292E;--1:#E1E4E8">  </span><span style="--0:#616972;--1:#99A0A6"># 打包构建</span></div></div></code></pre><div class="copy-btn-icon"></div></figure></div></section>
+<section class="markdown-section"><h2 id="插件系统">插件系统<a class="anchor" href="https://123a.qd.je/posts/drift-browser/#%E6%8F%92%E4%BB%B6%E7%B3%BB%E7%BB%9F"><span class="anchor-icon" data-pagefind-ignore>#</span></a></h2><p>在 <code>plugins/</code> 目录放置符合规范的文件夹即可加载插件：</p><div class="expressive-code"><figure class="frame" data-language="text"><figcaption class="header"></figcaption><pre data-language="text" class="wrap" style="--ecMaxLine:43ch"><code><div class="ec-line"><div class="gutter"><div class="ln" aria-hidden="true">1</div></div><div class="code"><span style="--0:#24292e;--1:#e1e4e8">plugins/</span></div></div><div class="ec-line" style="--ecIndent:2ch"><div class="gutter"><div class="ln" aria-hidden="true">2</div></div><div class="code"><span class="indent"><span style="--0:#24292e;--1:#e1e4e8">  </span></span><span style="--0:#24292e;--1:#e1e4e8">my-plugin/</span></div></div><div class="ec-line" style="--ecIndent:4ch"><div class="gutter"><div class="ln" aria-hidden="true">3</div></div><div class="code"><span class="indent"><span style="--0:#24292e;--1:#e1e4e8">    </span></span><span style="--0:#24292e;--1:#e1e4e8">drift-plugin.json    ← 插件清单（必需）</span></div></div><div class="ec-line" style="--ecIndent:4ch"><div class="gutter"><div class="ln" aria-hidden="true">4</div></div><div class="code"><span class="indent"><span style="--0:#24292e;--1:#e1e4e8">    </span></span><span style="--0:#24292e;--1:#e1e4e8">renderer.js          ← 渲染进程入口（可选）</span></div></div><div class="ec-line" style="--ecIndent:4ch"><div class="gutter"><div class="ln" aria-hidden="true">5</div></div><div class="code"><span class="indent"><span style="--0:#24292e;--1:#e1e4e8">    </span></span><span style="--0:#24292e;--1:#e1e4e8">index.js             ← 主进程入口（可选）</span></div></div><div class="ec-line" style="--ecIndent:4ch"><div class="gutter"><div class="ln" aria-hidden="true">6</div></div><div class="code"><span class="indent"><span style="--0:#24292e;--1:#e1e4e8">    </span></span><span style="--0:#24292e;--1:#e1e4e8">inject.js            ← Webview 注入脚本（可选）</span></div></div><div class="ec-line" style="--ecIndent:4ch"><div class="gutter"><div class="ln" aria-hidden="true">7</div></div><div class="code"><span class="indent"><span style="--0:#24292e;--1:#e1e4e8">    </span></span><span style="--0:#24292e;--1:#e1e4e8">locales/             ← 国际化文件（可选）</span></div></div></code></pre><div class="copy-btn-icon"></div></figure></div><p>源码：<a href="https://github.com/151shi23/drift-browser" data-content-link-kind="external" target="_blank" rel="nofollow noopener noreferrer">github.com/151shi23/drift-browser</a></p></section>]]></content>
+    <author><name>151shi23</name></author>
+    <category term="项目"/>
+  </entry>
+</feed>
